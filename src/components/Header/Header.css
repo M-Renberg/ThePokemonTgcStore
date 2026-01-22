@@ -1,0 +1,35 @@
+header {
+    position: fixed;
+    width: 100%;
+    background-color: rgb(244, 236, 225);
+    border: 15px solid rgb(175, 44, 44);
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    padding: 1rem 0 1rem 1rem;
+
+    #header-logo {
+        font-size: 26px;
+        padding: 7px 0 0 0;
+        text-decoration: none;
+        color: black;
+
+    }
+
+    nav {
+        a {
+            display: block;
+            text-decoration: none;
+            float: left;
+            padding: 15px 20px 10px 5px;
+
+            &:first-child {
+                padding-left: 10rem;
+            }
+
+            &:last-child {
+                padding-right: 0;
+                margin-right: 0;
+            }
+        }
+    }
+}

@@ -1,0 +1,16 @@
+footer {
+    background-color: rgb(175, 44, 44);
+    padding: 1rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+
+    h1 {
+        font-size: 18px;
+        margin: 0 7px 0 6px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+}

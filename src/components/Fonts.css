@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Fontdiner+Swanky&family=Funnel+Display:wght@300..800&display=swap');
+
+h1 {
+    font-family: 'Fontdiner Swanky';
+}
+
+p,
+a {
+    font-family: 'Funnel Display';
+}
+
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'DM Serif Text';
+}
