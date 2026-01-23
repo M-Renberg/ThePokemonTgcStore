@@ -1,0 +1,31 @@
+#pokemonFilterBar {
+
+    margin-left: 1rem;
+
+    h2 {
+        margin-bottom: 1rem;
+    }
+
+    label {
+        margin-right: 10px;
+
+        select {
+            margin-left: 5px;
+        }
+    }
+
+
+}
+
+#pokemonCardWhileBrowsing {
+    display: grid;
+    grid-template-rows: repeat(4, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin: 1rem;
+
+    section {
+        display: flex;
+        margin-top: 2rem;
+
+    }
+}
