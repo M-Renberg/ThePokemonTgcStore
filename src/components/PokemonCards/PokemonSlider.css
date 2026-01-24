@@ -1,0 +1,18 @@
+.slider-wrapper {
+    width: 90%;
+    margin: 0 auto;
+    padding-top: 20px;
+}
+
+.slide-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 350px;
+    background-color: rgb(244, 236, 225);
+    width: 95%;
+    margin: 0 auto;
+}
