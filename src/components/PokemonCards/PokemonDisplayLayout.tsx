@@ -1,7 +1,6 @@
 import type { PokemonData } from "./PokemonData";
 
 
-
 export default function Pokemon({ name, types, images, price, stock }: PokemonData) {
 
     let inStock: number;
@@ -20,6 +19,7 @@ export default function Pokemon({ name, types, images, price, stock }: PokemonDa
     else {
         cardPrice = 0;
     }
+
 
 
     return <section>
