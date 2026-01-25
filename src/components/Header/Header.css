@@ -1,7 +1,7 @@
 header {
     position: fixed;
     width: 100%;
-    background-color: rgb(244, 236, 225);
+    background-color: rgb(241, 231, 215);
     border: 15px solid rgb(175, 44, 44);
     display: grid;
     grid-template-columns: 2fr 1fr;
