@@ -7,6 +7,9 @@ import './Products.css'
 import '../utils/Modal.css'
 import Modal from '../utils/Modal'
 import PokemonDetails from '../components/PokemonCards/PokemonDetails'
+import { useCart } from '../components/context/CartContext'
+
+
 
 export default function Products() {
     const [searchCard, setSeachCard] = useState("");
@@ -17,6 +20,8 @@ export default function Products() {
     const [selectedPokemon, setSelectedPokemon] = useState<PokemonData | null>(null);
 
     const pokemons = useFetchJson<PokemonData[]>('/json/data1.json');
+
+    const { addToCart } = useCart();
 
     const sortPokemons = (a: PokemonData, b: PokemonData) => {
         switch (sortOrder) {
@@ -70,8 +75,10 @@ export default function Products() {
                     .map((props, i) => (
                         <div key={i} >
                             <Pokemon {...props} />
-                            <button id='read-more-btn' onClick={() => setSelectedPokemon(props)}>Read more</button>
-                            <button id='buy-btn'>Add to basket</button>
+                            <button className='read-more-btn' onClick={() => setSelectedPokemon(props)}>Read more</button>
+                            <button className='buy-btn' onClick={() => {
+                                addToCart(props)
+                            }}>Add to cart</button>
                         </div>
                     ))
             }

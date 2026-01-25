@@ -1,5 +1,6 @@
 import { Link, NavLink } from 'react-router-dom';
 import routes from '../../routes';
+import CartIcon from '../CartIcon';
 
 import './Header.css'
 
@@ -15,6 +16,7 @@ export default function Header() {
             {routes.filter(x => x.menuLabel)
                 .map(({ menuLabel, path }, i) =>
                     <NavLink key={i} to={path}>{menuLabel}</NavLink>)}
+            <CartIcon />
         </nav>
     </header>;
 }

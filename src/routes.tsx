@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import StartPage from './pages/StartPage'
 import Products from './pages/Products';
+import CartPage from './pages/CartPage';
 
 interface Route {
     element: JSX.Element;
@@ -10,7 +11,8 @@ interface Route {
 
 const routes: Route[] = [
     { element: <StartPage />, path: '/', menuLabel: 'Start' },
-    { element: <Products />, path: '/Products', menuLabel: 'Products' }
+    { element: <Products />, path: '/Products', menuLabel: 'Products' },
+    { element: <CartPage />, path: '/cart' }
 ];
 
 export default routes;

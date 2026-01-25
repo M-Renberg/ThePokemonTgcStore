@@ -1,11 +1,15 @@
 import type { PokemonData } from './PokemonData';
 import './PokemonDetails.css';
+import { useCart } from '../context/CartContext';
 
 interface DetailsProps {
     pokemon: PokemonData;
 }
 
 export default function PokemonDetails({ pokemon }: DetailsProps) {
+
+    const { addToCart } = useCart();
+
     return (
         <div className="details-container">
 
@@ -39,8 +43,12 @@ export default function PokemonDetails({ pokemon }: DetailsProps) {
                     </>
                 )}
 
-                <button className="buy-button">
-                    Add to basket
+                <button className="buy-button"
+                    onClick={() => {
+                        addToCart(pokemon);
+                        alert('item has been added')
+                    }}>
+                    Add to cart
                 </button>
             </div>
         </div>

@@ -32,7 +32,7 @@
 
 
 
-#read-more-btn {
+.read-more-btn {
     margin-top: 10px;
     padding: 8px 16px;
     background-color: #3b4cca;
@@ -48,7 +48,7 @@
     }
 }
 
-#buy-btn {
+.buy-btn {
     margin-top: 10px;
     padding: 8px 16px;
     background-color: #ffcb05;
