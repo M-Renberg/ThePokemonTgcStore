@@ -1,0 +1,15 @@
+.not-found-style {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    h2,
+    p {
+        margin: 1rem;
+
+        &:first-child {
+            margin-top: 4rem;
+        }
+    }
+}
