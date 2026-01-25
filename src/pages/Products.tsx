@@ -6,6 +6,7 @@ import Pokemon from '../components/PokemonCards/PokemonDisplayLayout'
 import './Products.css'
 import '../utils/Modal.css'
 import Modal from '../utils/Modal'
+import PokemonDetails from '../components/PokemonCards/PokemonDetails'
 
 export default function Products() {
     const [searchCard, setSeachCard] = useState("");
@@ -67,12 +68,10 @@ export default function Products() {
                     })
                     .sort(sortPokemons)
                     .map((props, i) => (
-                        <div
-                            key={i}
-                            onClick={() => setSelectedPokemon(props)}
-                            style={{ cursor: 'pointer' }}
-                        >
+                        <div key={i} >
                             <Pokemon {...props} />
+                            <button id='read-more-btn' onClick={() => setSelectedPokemon(props)}>Read more</button>
+                            <button id='buy-btn'>Add to basket</button>
                         </div>
                     ))
             }
@@ -82,52 +81,7 @@ export default function Products() {
             onClose={() => setSelectedPokemon(null)}
         >
             {selectedPokemon && (
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', color: '#333' }}>
-                    <div style={{ textAlign: 'center' }}>
-                        <h2>{selectedPokemon.name}</h2>
-                        <img
-                            src={selectedPokemon.images.large}
-                            alt={selectedPokemon.name}
-                            style={{ maxWidth: '100%', maxHeight: '400px', objectFit: 'contain' }}
-                        />
-                    </div>
-                    <div>
-                        <p><strong>Typ:</strong> {selectedPokemon.types?.join(', ') || 'N/A'}</p>
-                        <p><strong>HP:</strong> {selectedPokemon.hp}</p>
-                        <p><strong>Pris:</strong> {selectedPokemon.price} kr</p>
-
-                        {selectedPokemon.attacks && (
-                            <>
-                                <h4>Attacks:</h4>
-                                <ul style={{ paddingLeft: '20px' }}>
-                                    {selectedPokemon.attacks.map((atk, index) => (
-                                        <li key={index} style={{ marginBottom: '5px' }}>
-                                            <strong>{atk.name}</strong>
-                                            {atk.damage && ` (${atk.damage})`}
-                                            <br />
-                                            <small>{atk.text}</small>
-                                        </li>
-                                    ))}
-                                </ul>
-                            </>
-                        )}
-
-                        <button
-                            style={{
-                                marginTop: '20px',
-                                padding: '10px 20px',
-                                backgroundColor: '#ffcb05',
-                                border: 'none',
-                                borderRadius: '5px',
-                                fontWeight: 'bold',
-                                cursor: 'pointer',
-                                width: '100%'
-                            }}
-                        >
-                            Lägg i varukorg
-                        </button>
-                    </div>
-                </div>
+                <PokemonDetails pokemon={selectedPokemon} />
             )}
         </Modal>
 

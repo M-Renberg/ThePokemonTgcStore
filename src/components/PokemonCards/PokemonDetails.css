@@ -1,0 +1,40 @@
+.details-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    color: #333;
+}
+
+.details-header {
+    text-align: center;
+}
+
+.details-image {
+    max-width: 100%;
+    max-height: 400px;
+    object-fit: contain;
+}
+
+.attacks-list {
+    padding-left: 20px;
+}
+
+.attack-item {
+    margin-bottom: 5px;
+}
+
+.buy-button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #ffcb05;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.2s;
+}
+
+.buy-button:hover {
+    background-color: #c7a008;
+}
