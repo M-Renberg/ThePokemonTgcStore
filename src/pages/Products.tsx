@@ -34,7 +34,7 @@ export default function Products() {
     }
 
     return pokemons && <>
-        <div id="pokemonFilterBar">
+        <div className="pokemon-filter-bar">
             <h2>Pokemon cards</h2>
             <Select {...{
                 label: 'Card Type',

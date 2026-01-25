@@ -1,4 +1,4 @@
-#pokemonFilterBar {
+.pokemon-filter-bar {
 
     margin-left: 1rem;
 
@@ -17,7 +17,7 @@
 
 }
 
-#pokemonCardWhileBrowsing {
+.pokemon-card-while-browsing {
     display: grid;
     grid-template-rows: repeat(4, 1fr);
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -64,7 +64,7 @@
     }
 }
 
-#cardInfoContainer {
+.card-info-container {
 
     h2 {
         padding-left: 5px;
