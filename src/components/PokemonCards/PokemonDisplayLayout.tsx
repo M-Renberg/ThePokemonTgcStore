@@ -24,7 +24,7 @@ export default function Pokemon({ name, types, images, price, stock, rarity, fla
 
     return <section>
         <img src={images.small} alt={"image of" + name} />
-        <div id="cardInfoContainer">
+        <div className="card-info-container">
             <h2>{name.slice(0, 1).toUpperCase() + name.slice(1)}</h2>
             <p>Rarity: {rarity}</p>
             <p>{flavorText}</p>

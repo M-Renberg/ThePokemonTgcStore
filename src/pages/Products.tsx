@@ -59,7 +59,7 @@ export default function Products() {
                 onChange={(e) => setSeachCard(e.target.value)}
             />
         </div>
-        <div id="pokemonCardWhileBrowsing">
+        <div className="pokemon-card-while-browsing">
             {
                 pokemons
                     .filter(({ supertype }) =>
