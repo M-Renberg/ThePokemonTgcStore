@@ -2,10 +2,11 @@ header {
     position: fixed;
     width: 100%;
     background-color: rgb(241, 231, 215);
-    border: 15px solid rgb(175, 44, 44);
     display: grid;
     grid-template-columns: 2fr 1fr;
     padding: 1rem 0 1rem 1rem;
+    z-index: 100;
+
 
     #header-logo {
         font-size: 26px;
@@ -30,6 +31,28 @@ header {
                 padding-right: 0;
                 margin-right: 0;
             }
+
+            &:hover {
+                color: rgb(70, 176, 176);
+            }
         }
     }
+}
+
+header::before {
+    content: "";
+    position: absolute;
+
+    top: 5px;
+    left: 0;
+    right: 0;
+    bottom: -15px;
+
+    background: linear-gradient(90deg, #e7d474, #e7d474, #f2f296, #e7d474);
+    background-size: 200% 200%;
+
+    filter: blur(22px);
+    opacity: 0.6;
+    z-index: -1;
+    border-radius: 0 0 25px 25px;
 }

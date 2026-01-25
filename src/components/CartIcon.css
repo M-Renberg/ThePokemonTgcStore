@@ -2,9 +2,11 @@
     position: relative;
     text-decoration: none;
     font-size: 1.5rem;
-    margin-left: 15px;
+    margin-left: 10px;
     display: flex;
     align-items: center;
+    top: -11px;
+
 }
 
 .cart-badge {
